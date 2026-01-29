@@ -101,6 +101,7 @@ input, textarea {
         border: none !important;
         overflow: visible !important;
         height: auto !important;
+        font-size: 12pt !important; 
     }
 
     .step-item { 
@@ -108,20 +109,28 @@ input, textarea {
         break-inside: avoid !important;
         border: none !important;
         border-bottom: 1px solid #eee !important;
-        margin-bottom: 30px !important;
+        margin-bottom: 20px !important;
         display: block !important;
     }
 
-    .hero-upload, .step-img-box { 
-        height: auto !important; 
-        min-height: 200px !important; 
-        max-height: 500px !important;
-        page-break-inside: avoid !important;
+    .hero-upload { 
+        height: 250px !important;
+        display: block !important;
+        margin-bottom: 15px !important;
+    }
+
+    .step-img-box { 
+        height: 200px !important;
+        display: block !important;
+        margin-top: 10px !important;
     }
 
     .hero-upload img, .step-img-box img { 
         object-fit: contain !important;
-        width: auto !important;
+        height: 100% !important; 
+        width: 100% !important;
+        max-height: 100% !important;
         margin: 0 auto !important;
+        display: block !important;
     }
 }
