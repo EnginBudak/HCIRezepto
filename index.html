@@ -10,7 +10,6 @@
 
 <div class="app-container">
     <div id="recipe-card" class="card">
-        <!-- Hauptbild -->
         <div class="hero-upload" onclick="document.getElementById('file-main').click()">
             <img id="prev-main" class="hidden">
             <span id="label-main" class="ui-element">📸 Titelbild auswählen</span>
@@ -18,7 +17,6 @@
         </div>
 
         <div class="content">
-            <!-- Titel -->
             <input type="text" class="title-input" id="inp-title" placeholder="Rezept Name">
             
             <div class="section-label">Zutaten</div>
@@ -30,8 +28,6 @@
             <button class="btn btn-add ui-element" onclick="addStep()">+ Arbeitsschritt</button>
         </div>
     </div>
-
-    <!-- UI Buttons -->
     <div class="ui-controls ui-element">
         <button class="btn btn-main" onclick="prepareAndPrint()">💾 ALS PDF SPEICHERN</button>
         <button class="btn-reset" onclick="if(confirm('Alles löschen?')) location.reload()">App zurücksetzen</button>
